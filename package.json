@@ -1,0 +1,25 @@
+{
+  "name": "expense-tracker-cli",
+  "version": "1.0.0",
+  "description": "A CLI expense tracker built with TypeScript, using a repository pattern over local JSON storage.",
+  "type": "module",
+  "bin": {
+    "expense": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "tsx src/index.ts",
+    "test": "vitest run"
+  },
+  "keywords": ["cli", "typescript", "expense-tracker"],
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsx": "^4.16.0",
+    "typescript": "^5.5.0",
+    "vitest": "^2.0.0"
+  }
+}
